@@ -3,7 +3,7 @@
 
 <br>
 
-## 땡쿠들 😎
+# 땡쿠들 😎
 
 ### Backend
 |![](https://github.com/jayjaehunchoi.png?size=100)|![](https://github.com/sure-why-not.png?size=100)|![](https://github.com/yhh1056.png?size=100)|![](https://github.com/skullkim.png?size=100)|
