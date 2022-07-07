@@ -5,3 +5,4 @@
 #### 땡쿠의 기술
 * [기술 스택](https://github.com/woowacourse-teams/2022-thankoo/wiki/%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D)
 * [도메인 용어 사전](https://github.com/woowacourse-teams/2022-thankoo/wiki/%EB%8F%84%EB%A9%94%EC%9D%B8-%EC%9A%A9%EC%96%B4-%EC%82%AC%EC%A0%84)
+* [Git 컨벤션](https://github.com/woowacourse-teams/2022-thankoo/wiki/Git-%EC%BB%A8%EB%B2%A4%EC%85%98)
