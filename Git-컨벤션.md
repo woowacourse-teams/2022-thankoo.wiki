@@ -1,3 +1,5 @@
+## Commit Message 컨벤션
+
 ```java
 feat: 새로운 기능 추가
 fix: 버그 수정
