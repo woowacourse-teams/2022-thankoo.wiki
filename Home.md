@@ -1,4 +1,4 @@
-# 땡쿠 💌
+# 당신의 마음을 전달하세요, 땡쿠 💌
 <img width="1680" alt="스크린샷 2022-07-07 오후 4 30 06" src="https://user-images.githubusercontent.com/94965944/177717013-f6ce7336-fda9-47ba-8426-fe50e2794803.png">
 
 <br>
