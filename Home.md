@@ -1,5 +1,5 @@
 # 당신의 마음을 전달하세요, 땡쿠 💌
-<img width="1680" alt="스크린샷 2022-07-07 오후 4 30 06" src="https://user-images.githubusercontent.com/94965944/177717013-f6ce7336-fda9-47ba-8426-fe50e2794803.png">
+<img width="1676" alt="스크린샷 2022-07-08 오후 3 26 25" src="https://user-images.githubusercontent.com/94965944/177930267-07911233-60b7-41ba-9ad6-0ae985521f57.png">
 
 <br>
 
