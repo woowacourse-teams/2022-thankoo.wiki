@@ -3,6 +3,8 @@
 
 <br>
 
+# [🛠땡쿠 기술블로그](https://2022-thankoo.github.io/)
+
 # 땡쿠들 😎
 
 ### Backend
